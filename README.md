@@ -1,4 +1,4 @@
-# Verificación de la Tabla III — Identificación de UAVs/Drones por RF con bajo costo computacional para procesadores ARM de 64 bits
+# Identificación de UAVs/Drones por RF con bajo costo computacional para procesadores ARM de 64 bits
 
 Trabajo de grado de la Maestría en Analítica de Datos (profundización), Universidad del Norte.
 Autor: Donnys Torres Lozano. Asesora: Margarita Rosa Gamarra.
