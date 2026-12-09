@@ -1,15 +1,12 @@
 # Identificación de UAVs/Drones por RF con bajo costo computacional para procesadores ARM de 64 bits
 
-Trabajo de grado de la Maestría en Analítica de Datos (profundización), Universidad del Norte.
-Autor: Donnys Torres Lozano. Asesora: Margarita Rosa Gamarra.
+Trabajo de grado de la Maestría en Analítica de Datos (profundización)
+Autor: Donnys Torres Lozano. 
 
 ## Qué es este repositorio
 
-Este **no** es el repositorio del proyecto. Es un paquete de verificación, pensado para que el jurado pueda reproducir por sí mismo la Tabla III del artículo (exactitud, precisión, recall, F1 macro y AUC de los 10 clasificadores comparados) sin tener que explorar todo el código fuente.
+Es un paquete de verificación, pensado para que  pueda reproducir por sí mismo la Tabla III del artículo (exactitud, precisión, recall, F1 macro y AUC de los 10 clasificadores comparados) sin tener que explorar todo el código fuente.
 
-El código, los datos de los reportes, las pruebas y el historial completo de desarrollo están en el repositorio del proyecto:
-
-**[DTL-DA/drffr2-green](https://github.com/DTL-DA/drffr2-green)**, etiqueta [`articulo-final`](https://github.com/DTL-DA/drffr2-green/releases/tag/articulo-final) (versión entregada y auditada del artículo).
 
 ## Qué permite verificar
   
